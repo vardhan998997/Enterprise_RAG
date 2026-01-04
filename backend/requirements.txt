@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+sentence-transformers
+scikit-learn
+pandas
+requests
+beautifulsoup4
+langchain
+PyPDF2
+python-multipart

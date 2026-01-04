@@ -1,0 +1,76 @@
+<div class="app-wrapper">
+
+  <header class="header">
+    <h1>🚀 Enterprise Knowledge Assistant</h1>
+    <p>Multi-Source RAG · PDF · CSV · Website</p>
+  </header>
+
+  <div class="grid">
+
+    <!-- PDF -->
+    <div class="card">
+      <h2>📄 Upload PDF</h2>
+
+      <input type="file" (change)="onPDFSelect($event)" class="file-input">
+
+      <button (click)="uploadPDF()" class="btn purple">
+        Upload & Ingest
+      </button>
+    </div>
+
+    <!-- CSV -->
+    <div class="card">
+      <h2>📊 Upload CSV</h2>
+
+      <input type="file" (change)="onCSVSelect($event)" class="file-input">
+
+      <button (click)="uploadCSV()" class="btn blue">
+        Upload & Ingest
+      </button>
+    </div>
+
+    <!-- Website -->
+    <div class="card wide">
+      <h2>🌐 Ingest Website</h2>
+
+      <input type="text"
+             [(ngModel)]="siteUrl"
+             placeholder="https://example.com"
+             class="text-input">
+
+      <button (click)="uploadWebsite()" class="btn orange">
+        Crawl & Ingest
+      </button>
+    </div>
+
+    <!-- Question -->
+    <div class="card wide">
+      <h2>❓ Ask Your Question</h2>
+
+      <input type="text"
+             [(ngModel)]="question"
+             class="text-input big"
+             placeholder="Ask anything about your enterprise data...">
+
+      <button (click)="askQuestion()" class="btn green">
+        Get Answer
+      </button>
+
+      <div *ngIf="answer" class="answer-box">
+        <h3>💡 Answer</h3>
+        <p>{{answer}}</p>
+
+        <h4>📚 Sources Used</h4>
+        <ul>
+          <li *ngFor="let s of sources">{{s}}</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>💙 Built using Python + Angular | Advanced RAG System</p>
+  </footer>
+
+</div>

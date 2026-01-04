@@ -1,0 +1,126 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial;
+  background: linear-gradient(135deg, #1002cf, #0f172a, #020617);
+  min-height: 100vh;
+}
+
+/* Center wrapper */
+.app-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px;
+  color: rgb(223, 9, 9);
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  margin-bottom: 5px;
+  background: linear-gradient(90deg, #020e13, #c084fc, #f472b6);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Grid layout */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 18px;
+}
+
+/* Cards */
+.card {
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.15);
+
+  transition: transform .25s ease, box-shadow .25s ease;
+  box-shadow: 0 0 0 rgba(0,0,0,0.3);
+}
+
+.card:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.45);
+}
+
+.card.wide {
+  grid-column: span 2;
+}
+
+/* Inputs */
+.text-input,
+.file-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 8px;
+  margin-bottom: 10px;
+
+  background: rgba(0,0,0,0.45);
+  color: rgb(99, 94, 94);
+
+  transition: box-shadow .25s ease, border .2s ease;
+}
+
+.text-input:focus,
+.file-input:focus {
+  outline: none;
+  border: 1px solid #38bdf8;
+  box-shadow: 0 0 12px #38bdf8;
+}
+
+.big {
+  height: 46px;
+  font-size: 15px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  color: rgb(59, 56, 56);
+  cursor: pointer;
+  font-weight: 600;
+
+  transition: transform .2s, box-shadow .2s, filter .2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.15);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
+
+/* Button colors */
+.purple  { background: linear-gradient(45deg,#a855f7,#7c3aed); }
+.blue    { background: linear-gradient(45deg,#38bdf8,#2563eb); }
+.orange  { background: linear-gradient(45deg,#fb923c,#f97316); }
+.green   { background: linear-gradient(45deg,#4ade80,#16a34a); }
+
+/* Answer box */
+.answer-box {
+  margin-top: 15px;
+  padding: 14px;
+  border-radius: 14px;
+
+  background: rgba(0,0,0,0.6);
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* Footer */
+footer {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 13px;
+  opacity: .7;
+}
